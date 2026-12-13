@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Student Management System</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem auto; max-width: 900px; color: #222; }
+    h1 { color: #2c3e50; }
+    table { border-collapse: collapse; width: 100%; margin-top: 1.5rem; }
+    th, td { border: 1px solid #ddd; padding: 0.6rem; text-align: left; }
+    th { background: #2c3e50; color: white; }
+    tr:nth-child(even) { background: #f7f7f7; }
+    form.inline { display: inline; }
+    .card { background: #f4f6f7; padding: 1.2rem; border-radius: 8px; margin-top: 1.5rem; }
+    input, select { padding: 0.4rem; margin: 0.2rem 0; width: 100%; box-sizing: border-box; }
+    button { padding: 0.4rem 0.9rem; cursor: pointer; border: none; border-radius: 4px; }
+    .btn-add { background: #27ae60; color: white; }
+    .btn-update { background: #2980b9; color: white; margin-right: 0.3rem; }
+    .btn-delete { background: #c0392b; color: white; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; align-items: end; }
+  </style>
+</head>
+<body>
+  <h1>Student Management System</h1>
+
+  <div class="card">
+    <h2>Add Student</h2>
+    <form class="grid" method="post" action="/add">
+      <div>
+        <label>Name</label>
+        <input type="text" name="name" required>
+      </div>
+      <div>
+        <label>Roll No.</label>
+        <input type="text" name="roll_no" required>
+      </div>
+      <div>
+        <label>Course</label>
+        <input type="text" name="course" required>
+      </div>
+      <div>
+        <button class="btn-add" type="submit">Add Student</button>
+      </div>
+    </form>
+  </div>
+
+  <h2>All Students</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Roll No.</th>
+        <th>Course</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for student in students %}
+      <tr>
+        <form id="row-{{ student.id }}" method="post" action="/update/{{ student.id }}"></form>
+        <td>{{ student.id }}</td>
+        <td><input form="row-{{ student.id }}" type="text" name="name" value="{{ student.name }}"></td>
+        <td><input form="row-{{ student.id }}" type="text" name="roll_no" value="{{ student.roll_no }}"></td>
+        <td><input form="row-{{ student.id }}" type="text" name="course" value="{{ student.course }}"></td>
+        <td>
+          <button form="row-{{ student.id }}" class="btn-update" type="submit">Update</button>
+          <button form="row-{{ student.id }}" class="btn-delete" type="submit" formaction="/delete/{{ student.id }}">Delete</button>
+        </td>
+      </tr>
+      {% else %}
+      <tr><td colspan="5">No students yet. Add one above.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</body>
+</html>
