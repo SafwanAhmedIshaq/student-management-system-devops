@@ -1,0 +1,39 @@
+---
+- name: Configure the Student Management System application environment
+  hosts: local
+  become: true
+
+  vars:
+    app_dir: /opt/student-management-system
+    app_env_file: "{{ app_dir }}/.env"
+    db_user: sms_user
+    db_password: sms_pass
+    db_name: student_db
+
+  tasks:
+    - name: Install required system packages (dependencies)
+      apt:
+        name:
+          - python3-pip
+          - docker.io
+          - docker-compose
+        state: present
+        update_cache: true
+
+    - name: Ensure application directory exists
+      file:
+        path: "{{ app_dir }}"
+        state: directory
+        mode: "0755"
+
+    - name: Deploy application environment configuration file
+      template:
+        src: templates/env.j2
+        dest: "{{ app_env_file }}"
+        mode: "0644"
+
+    - name: Ensure Docker service is running and enabled
+      service:
+        name: docker
+        state: started
+        enabled: true
