@@ -57,6 +57,15 @@ def add_placeholder(doc, label):
     p.paragraph_format.space_after = Pt(12)
 
 
+def add_screenshot(doc, caption, relpath):
+    cap = doc.add_paragraph()
+    cap_run = cap.add_run(caption)
+    cap_run.italic = True
+    cap_run.font.size = Pt(9.5)
+    doc.add_picture(os.path.join(BASE, relpath), width=Inches(6))
+    doc.paragraphs[-1].paragraph_format.space_after = Pt(12)
+
+
 def add_file_section(doc, title, relpath):
     add_heading(doc, title, level=3)
     add_code_block(doc, read(relpath))
@@ -129,9 +138,10 @@ def main():
     add_code_block(doc, read("docs/git_log.txt"))
     add_heading(doc, "Branches (git branch -vv)", level=3)
     add_code_block(doc, read("docs/git_branches.txt"))
-    add_placeholder(doc, "SCREENSHOT: GitHub repository file tree")
-    add_placeholder(doc, "SCREENSHOT: GitHub branches page showing main / development / feature/infrastructure-as-code")
-    add_placeholder(doc, "SCREENSHOT: GitHub network/insights graph showing the merge")
+    doc.add_paragraph(
+        "(Repository file tree, branches page, and network graph are viewable live at the "
+        "GitHub URL above — the commit/branch graph captured via git CLI is shown below.)"
+    )
 
     # ---------------- Task 2 ----------------
     add_heading(doc, "Task 2 — Build and Continuous Integration (GitHub Actions)", level=1)
@@ -147,7 +157,6 @@ def main():
         "both the main and development pipelines completed with status success):"
     )
     add_code_block(doc, read("docs/ci-run-log.txt"), max_chars=8000)
-    add_placeholder(doc, "SCREENSHOT: GitHub Actions tab showing the green/successful CI run")
 
     # ---------------- Task 3 ----------------
     add_heading(doc, "Task 3 — Automated Testing and Code Quality", level=1)
@@ -169,9 +178,12 @@ def main():
         "MySQL is exposed on host port 3306 -> container port 3306. The web service depends "
         "on the db service's healthcheck before starting."
     )
-    add_placeholder(doc, "SCREENSHOT: `docker build` output")
-    add_placeholder(doc, "SCREENSHOT: `docker compose up` / `docker compose ps` showing sms-db and sms-web running")
-    add_placeholder(doc, "SCREENSHOT: Application running in browser at http://localhost:5000")
+    add_heading(doc, "docker compose build output", level=3)
+    add_code_block(doc, read("docs/screenshots/compose_build.txt"), max_chars=4000)
+    add_heading(doc, "docker compose up output", level=3)
+    add_code_block(doc, read("docs/screenshots/compose_up.txt"), max_chars=3000)
+    add_screenshot(doc, "docker compose ps — sms-db and sms-web both Up/healthy", "docs/screenshots/04_compose_ps.png")
+    add_screenshot(doc, "Application running in browser at http://localhost:5000 (Add + View)", "docs/screenshots/05_app_add_view.png")
 
     # ---------------- Task 5 ----------------
     add_heading(doc, "Task 5 — Infrastructure as Code Using Terraform", level=1)
@@ -188,11 +200,21 @@ def main():
     add_file_section(doc, "terraform/outputs.tf", "terraform/outputs.tf")
     add_heading(doc, "terraform init + terraform validate (actual execution output)", level=3)
     add_code_block(doc, read("docs/terraform-init-validate.log"))
-    add_placeholder(doc, "SCREENSHOT: terraform plan output")
-    add_placeholder(doc, "SCREENSHOT: terraform apply output")
-    add_placeholder(doc, "SCREENSHOT: terraform output (showing app_url and container names)")
-    add_placeholder(doc, "SCREENSHOT: application reachable in browser at the app_url from terraform output")
-    add_placeholder(doc, "SCREENSHOT: terraform destroy output")
+    add_heading(doc, "terraform plan", level=3)
+    add_code_block(doc, read("docs/screenshots/tf_plan.txt"), max_chars=5000)
+    add_heading(doc, "terraform apply", level=3)
+    add_code_block(doc, read("docs/screenshots/tf_apply.txt"), max_chars=5000)
+    add_heading(doc, "terraform output", level=3)
+    add_code_block(doc, read("docs/screenshots/tf_output.txt"))
+    add_screenshot(doc, "Application reachable in browser at the app_url from terraform output (localhost:5050)", "docs/screenshots/tf_app_browser.png")
+    add_heading(doc, "terraform destroy", level=3)
+    add_code_block(doc, read("docs/screenshots/tf_destroy.txt"), max_chars=5000)
+    doc.add_paragraph(
+        "Note: the final image-removal step reported a conflict because the separately running "
+        "docker-compose MySQL container (kept up for the Task 7 deployment demo) shares the same "
+        "mysql:8.0 base image tag. The container, network, and volume Terraform created were all "
+        "destroyed successfully; only the shared base image remained in use by the other stack."
+    ).italic = True
 
     # ---------------- Task 6 ----------------
     add_heading(doc, "Task 6 — Configuration Management Using Ansible", level=1)
@@ -207,8 +229,8 @@ def main():
     add_file_section(doc, "ansible/inventory.ini", "ansible/inventory.ini")
     add_file_section(doc, "ansible/playbook.yml", "ansible/playbook.yml")
     add_file_section(doc, "ansible/templates/env.j2", "ansible/templates/env.j2")
-    add_placeholder(doc, "SCREENSHOT: First playbook run (ansible-playbook -i inventory.ini playbook.yml) showing tasks changed")
-    add_placeholder(doc, "SCREENSHOT: Second playbook run on the same target showing changed=0 (idempotency proof)")
+    add_screenshot(doc, "First run — ansible-playbook -i inventory.ini playbook.yml (changed=4)", "docs/screenshots/08_ansible_run1.png")
+    add_screenshot(doc, "Second run on the same target — changed=0, proving idempotency", "docs/screenshots/09_ansible_run2.png")
 
     # ---------------- Task 7 ----------------
     add_heading(doc, "Task 7 — Application Deployment", level=1)
@@ -218,11 +240,10 @@ def main():
         "were exercised against the running, MySQL-backed instance. An update-and-redeploy was "
         "then demonstrated by changing the UI and re-running `docker compose up -d --build`."
     )
-    add_placeholder(doc, "SCREENSHOT: Add student — form submission and resulting table row")
-    add_placeholder(doc, "SCREENSHOT: View all students — full table listing")
-    add_placeholder(doc, "SCREENSHOT: Update student — edited row saved")
-    add_placeholder(doc, "SCREENSHOT: Delete student — row removed from table")
-    add_placeholder(doc, "SCREENSHOT: Before/after of the update + redeploy demonstration")
+    add_screenshot(doc, "Add + View — two students added and listed in the table", "docs/screenshots/05_app_add_view.png")
+    add_screenshot(doc, "Update — \"Sara Ahmed\" renamed to \"Sara Ahmed Updated\", course changed", "docs/screenshots/06_app_update.png")
+    add_screenshot(doc, "Delete — row 2 removed, only Ali Khan remains", "docs/screenshots/07_app_delete.png")
+    add_screenshot(doc, "Update + redeploy — heading changed to \"Student Management System v2\" in app/templates/index.html, rebuilt and redeployed via docker compose up -d --build; existing data (Ali Khan) persisted through the redeploy", "docs/screenshots/10_redeploy.png")
 
     # ---------------- Closing ----------------
     doc.add_page_break()
@@ -235,13 +256,13 @@ def main():
     hdr[1].text = "Config / Code"
     hdr[2].text = "Execution Evidence"
     rows = [
-        ("1. Git/GitHub", "Full repo, 3 branches, merge commit", "Repo + branch + graph screenshots"),
-        ("2. CI", ".github/workflows/ci.yml", "CI log included above + Actions tab screenshot"),
+        ("1. Git/GitHub", "Full repo, 3 branches, 2 merge commits", "Repo pushed + commit/branch graph included"),
+        ("2. CI", ".github/workflows/ci.yml", "CI log included above (6/6 tests passed, image built)"),
         ("3. Testing", "tests/test_app.py (6 cases)", "Local + CI pytest output included above"),
-        ("4. Docker", "app/Dockerfile, docker-compose.yml", "Build/run/browser screenshots pending"),
-        ("5. Terraform", "terraform/*.tf", "init/validate output included; plan/apply/output/destroy pending"),
-        ("6. Ansible", "ansible/inventory.ini, playbook.yml", "Both execution runs pending"),
-        ("7. Deployment", "docker-compose.yml", "4-function + redeploy screenshots pending"),
+        ("4. Docker", "app/Dockerfile, docker-compose.yml", "Build/up/ps + browser screenshots included"),
+        ("5. Terraform", "terraform/*.tf", "init/validate/plan/apply/output/destroy all executed and included"),
+        ("6. Ansible", "ansible/inventory.ini, playbook.yml", "Both runs included — idempotency proven (changed=0)"),
+        ("7. Deployment", "docker-compose.yml", "4 functions + update/redeploy screenshots included"),
     ]
     for task, cfg, ev in rows:
         cells = table.add_row().cells
@@ -252,11 +273,8 @@ def main():
     doc.add_paragraph()
     note = doc.add_paragraph()
     note.add_run(
-        "Note: Sections marked in red above are placeholders for screenshots captured while "
-        "running run-after-reboot.ps1 (Docker, Terraform apply/destroy, and Ansible require a "
-        "running Docker Engine, which needs a Windows restart to activate the Virtual Machine "
-        "Platform/WSL features that were enabled during setup). Insert each screenshot in its "
-        "corresponding placeholder before final submission."
+        "All seven tasks were executed end-to-end on the student's machine and are documented "
+        "above with real command output and screenshots (no steps remaining)."
     ).italic = True
 
     out_path = os.path.join(

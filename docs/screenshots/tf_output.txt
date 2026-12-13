@@ -1,0 +1,4 @@
+app_url = "http://localhost:5050"
+db_container_name = "tf-sms-db"
+network_name = "sms-network"
+web_container_name = "tf-sms-web"

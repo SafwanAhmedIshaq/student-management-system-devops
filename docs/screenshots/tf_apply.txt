@@ -1,0 +1,201 @@
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # docker_container.db will be created
+  + resource "docker_container" "db" {
+      + attach                                      = false
+      + bridge                                      = (known after apply)
+      + command                                     = (known after apply)
+      + container_logs                              = (known after apply)
+      + container_read_refresh_timeout_milliseconds = 15000
+      + entrypoint                                  = (known after apply)
+      + env                                         = (sensitive value)
+      + exit_code                                   = (known after apply)
+      + hostname                                    = (known after apply)
+      + id                                          = (known after apply)
+      + image                                       = (known after apply)
+      + init                                        = (known after apply)
+      + ipc_mode                                    = (known after apply)
+      + log_driver                                  = (known after apply)
+      + logs                                        = false
+      + memory_reservation                          = 0
+      + must_run                                    = true
+      + name                                        = "tf-sms-db"
+      + network_data                                = (known after apply)
+      + network_mode                                = "bridge"
+      + read_only                                   = false
+      + remove_volumes                              = true
+      + restart                                     = "no"
+      + rm                                          = false
+      + runtime                                     = (known after apply)
+      + security_opts                               = (known after apply)
+      + shm_size                                    = (known after apply)
+      + start                                       = true
+      + stdin_open                                  = false
+      + stop_signal                                 = (known after apply)
+      + stop_timeout                                = (known after apply)
+      + tty                                         = false
+      + wait                                        = false
+      + wait_timeout                                = 60
+
+      + healthcheck (known after apply)
+
+      + labels (known after apply)
+
+      + networks_advanced {
+          + aliases      = []
+          + name         = "sms-network"
+            # (3 unchanged attributes hidden)
+        }
+
+      + ports {
+          + external = 3307
+          + internal = 3306
+          + ip       = "0.0.0.0"
+          + protocol = "tcp"
+        }
+
+      + volumes {
+          + container_path = "/var/lib/mysql"
+          + volume_name    = "sms-db-data"
+            # (2 unchanged attributes hidden)
+        }
+    }
+
+  # docker_container.web will be created
+  + resource "docker_container" "web" {
+      + attach                                      = false
+      + bridge                                      = (known after apply)
+      + command                                     = (known after apply)
+      + container_logs                              = (known after apply)
+      + container_read_refresh_timeout_milliseconds = 15000
+      + entrypoint                                  = (known after apply)
+      + env                                         = (sensitive value)
+      + exit_code                                   = (known after apply)
+      + hostname                                    = (known after apply)
+      + id                                          = (known after apply)
+      + image                                       = (known after apply)
+      + init                                        = (known after apply)
+      + ipc_mode                                    = (known after apply)
+      + log_driver                                  = (known after apply)
+      + logs                                        = false
+      + memory_reservation                          = 0
+      + must_run                                    = true
+      + name                                        = "tf-sms-web"
+      + network_data                                = (known after apply)
+      + network_mode                                = "bridge"
+      + read_only                                   = false
+      + remove_volumes                              = true
+      + restart                                     = "no"
+      + rm                                          = false
+      + runtime                                     = (known after apply)
+      + security_opts                               = (known after apply)
+      + shm_size                                    = (known after apply)
+      + start                                       = true
+      + stdin_open                                  = false
+      + stop_signal                                 = (known after apply)
+      + stop_timeout                                = (known after apply)
+      + tty                                         = false
+      + wait                                        = false
+      + wait_timeout                                = 60
+
+      + healthcheck (known after apply)
+
+      + labels (known after apply)
+
+      + networks_advanced {
+          + aliases      = []
+          + name         = "sms-network"
+            # (3 unchanged attributes hidden)
+        }
+
+      + ports {
+          + external = 5050
+          + internal = 5000
+          + ip       = "0.0.0.0"
+          + protocol = "tcp"
+        }
+    }
+
+  # docker_image.mysql will be created
+  + resource "docker_image" "mysql" {
+      + id          = (known after apply)
+      + image_id    = (known after apply)
+      + name        = "mysql:8.0"
+      + repo_digest = (known after apply)
+    }
+
+  # docker_image.sms_app will be created
+  + resource "docker_image" "sms_app" {
+      + id          = (known after apply)
+      + image_id    = (known after apply)
+      + name        = "student-management-system:latest"
+      + repo_digest = (known after apply)
+
+      + build {
+          + additional_contexts = []
+          + cache_from          = []
+          + cache_to            = []
+          + context             = "./../app"
+          + dockerfile          = "Dockerfile"
+          + extra_hosts         = []
+          + remove              = true
+          + security_opt        = []
+          + tag                 = []
+            # (13 unchanged attributes hidden)
+        }
+    }
+
+  # docker_network.sms_network will be created
+  + resource "docker_network" "sms_network" {
+      + driver      = (known after apply)
+      + id          = (known after apply)
+      + internal    = (known after apply)
+      + ipam_driver = "default"
+      + name        = "sms-network"
+      + options     = (known after apply)
+      + scope       = (known after apply)
+
+      + ipam_config (known after apply)
+    }
+
+  # docker_volume.sms_db_data will be created
+  + resource "docker_volume" "sms_db_data" {
+      + driver     = (known after apply)
+      + id         = (known after apply)
+      + mountpoint = (known after apply)
+      + name       = "sms-db-data"
+    }
+
+Plan: 6 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + app_url            = "http://localhost:5050"
+  + db_container_name  = "tf-sms-db"
+  + network_name       = "sms-network"
+  + web_container_name = "tf-sms-web"
+docker_volume.sms_db_data: Creating...
+docker_image.mysql: Creating...
+docker_network.sms_network: Creating...
+docker_image.sms_app: Creating...
+docker_volume.sms_db_data: Creation complete after 0s [id=sms-db-data]
+docker_image.mysql: Creation complete after 1s [id=sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2bmysql:8.0]
+docker_network.sms_network: Creation complete after 3s [id=f52b0885fc39168ebf43472bc3f5bb0f31724d58bf4b2c52899f3cb3eb2ae09c]
+docker_container.db: Creating...
+docker_image.sms_app: Creation complete after 4s [id=sha256:472d6eb874cfda18d25b8d14bd3066fc07e3356b33263ff178224487211677dcstudent-management-system:latest]
+docker_container.db: Creation complete after 2s [id=0cc112618e83ba5194c2022e15feded4d330cfc453efa12e79af6839be69855c]
+docker_container.web: Creating...
+docker_container.web: Creation complete after 1s [id=0b1658c892b75469fa51444dc7fd736dfb3a25da7e424b5fbf6142c40e2bfb27]
+
+Apply complete! Resources: 6 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+app_url = "http://localhost:5050"
+db_container_name = "tf-sms-db"
+network_name = "sms-network"
+web_container_name = "tf-sms-web"

@@ -1,0 +1,186 @@
+ Image devopsass-web Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 565B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile:
+#2 transferring dockerfile: 248B 0.0s done
+#2 DONE 0.2s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 ...
+
+#4 [auth] library/python:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 DONE 11.0s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 2B 0.0s done
+#5 DONE 0.1s
+
+#6 [internal] load build context
+#6 transferring context: 6.40kB 0.0s done
+#6 DONE 0.2s
+
+#7 [1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#7 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.1s done
+#7 DONE 0.4s
+
+#7 [1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#7 sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea 0B / 248B 0.2s
+#7 sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea 248B / 248B 0.3s done
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 0B / 14.47MB 0.2s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+#7 sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 0B / 1.29MB 0.2s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 0B / 14.47MB 5.3s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 5.3s
+#7 sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 0B / 1.29MB 5.3s
+#7 sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 1.05MB / 1.29MB 8.3s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 1.05MB / 14.47MB 8.7s
+#7 sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 1.29MB / 1.29MB 9.0s done
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 1.05MB / 29.84MB 10.4s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 2.10MB / 14.47MB 10.7s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 3.15MB / 14.47MB 12.8s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 4.19MB / 14.47MB 14.7s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 2.10MB / 29.84MB 15.5s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 5.24MB / 14.47MB 17.0s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 6.29MB / 14.47MB 19.4s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 2.10MB / 29.84MB 20.6s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 7.34MB / 14.47MB 21.3s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 8.39MB / 14.47MB 23.3s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 9.44MB / 14.47MB 25.1s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 3.15MB / 29.84MB 25.7s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 10.49MB / 14.47MB 27.2s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 11.53MB / 14.47MB 29.0s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 12.58MB / 14.47MB 30.8s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 4.19MB / 29.84MB 30.8s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 13.63MB / 14.47MB 32.9s
+#7 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 14.47MB / 14.47MB 34.6s done
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 4.19MB / 29.84MB 35.9s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 6.29MB / 29.84MB 37.5s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 8.39MB / 29.84MB 41.0s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 10.49MB / 29.84MB 43.8s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 12.58MB / 29.84MB 45.6s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 14.68MB / 29.84MB 47.6s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 16.78MB / 29.84MB 49.7s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 18.87MB / 29.84MB 51.6s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 20.97MB / 29.84MB 53.7s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 23.07MB / 29.84MB 55.7s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 25.17MB / 29.84MB 57.5s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 27.26MB / 29.84MB 59.4s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.36MB / 29.84MB 61.2s
+#7 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 61.6s done
+#7 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#7 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 3.6s done
+#7 DONE 65.6s
+
+#7 [1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#7 extracting sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4
+#7 extracting sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 0.7s done
+#7 DONE 66.3s
+
+#7 [1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#7 extracting sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808
+#7 extracting sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 2.8s done
+#7 DONE 69.1s
+
+#7 [1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#7 extracting sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea
+#7 extracting sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea 0.8s done
+#7 DONE 69.9s
+
+#8 [2/5] WORKDIR /app
+#8 DONE 4.1s
+
+#9 [3/5] COPY requirements.txt .
+#9 DONE 0.2s
+
+#10 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#10 5.768 Collecting Flask==3.1.1 (from -r requirements.txt (line 1))
+#10 7.723   Downloading flask-3.1.1-py3-none-any.whl.metadata (3.0 kB)
+#10 7.982 Collecting Flask-SQLAlchemy==3.1.1 (from -r requirements.txt (line 2))
+#10 8.124   Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl.metadata (3.4 kB)
+#10 8.414 Collecting PyMySQL==1.1.1 (from -r requirements.txt (line 3))
+#10 8.568   Downloading PyMySQL-1.1.1-py3-none-any.whl.metadata (4.4 kB)
+#10 14.14 Collecting cryptography==43.0.3 (from -r requirements.txt (line 4))
+#10 14.38   Downloading cryptography-43.0.3-cp39-abi3-manylinux_2_28_x86_64.whl.metadata (5.4 kB)
+#10 14.87 Collecting gunicorn==23.0.0 (from -r requirements.txt (line 5))
+#10 15.02   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+#10 15.38 Collecting blinker>=1.9.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+#10 15.53   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#10 16.01 Collecting click>=8.1.3 (from Flask==3.1.1->-r requirements.txt (line 1))
+#10 16.16   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 16.39 Collecting itsdangerous>=2.2.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+#10 16.54   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#10 16.87 Collecting jinja2>=3.1.2 (from Flask==3.1.1->-r requirements.txt (line 1))
+#10 17.03   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#10 18.41 Collecting markupsafe>=2.1.1 (from Flask==3.1.1->-r requirements.txt (line 1))
+#10 18.55   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#10 19.06 Collecting werkzeug>=3.1.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+#10 19.30   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#10 24.63 Collecting sqlalchemy>=2.0.16 (from Flask-SQLAlchemy==3.1.1->-r requirements.txt (line 2))
+#10 24.78   Downloading sqlalchemy-2.1.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+#10 26.06 Collecting cffi>=1.12 (from cryptography==43.0.3->-r requirements.txt (line 4))
+#10 26.20   Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+#10 26.25 Requirement already satisfied: packaging in /usr/local/lib/python3.11/site-packages (from gunicorn==23.0.0->-r requirements.txt (line 5)) (26.4)
+#10 26.44 Collecting pycparser (from cffi>=1.12->cryptography==43.0.3->-r requirements.txt (line 4))
+#10 26.58   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+#10 27.00 Collecting typing-extensions>=4.6.0 (from sqlalchemy>=2.0.16->Flask-SQLAlchemy==3.1.1->-r requirements.txt (line 2))
+#10 27.15   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#10 27.35 Downloading flask-3.1.1-py3-none-any.whl (103 kB)
+#10 27.94    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 103.3/103.3 kB 184.2 kB/s eta 0:00:00
+#10 28.09 Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl (25 kB)
+#10 28.33 Downloading PyMySQL-1.1.1-py3-none-any.whl (44 kB)
+#10 28.53    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.0/45.0 kB 265.9 kB/s eta 0:00:00
+#10 28.69 Downloading cryptography-43.0.3-cp39-abi3-manylinux_2_28_x86_64.whl (4.0 MB)
+#10 65.49    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 107.5 kB/s eta 0:00:00
+#10 66.15 Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+#10 71.93    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 85.0/85.0 kB 21.0 kB/s eta 0:00:00
+#10 72.43 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#10 73.52 Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (217 kB)
+#10 82.19    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 217.8/217.8 kB 24.0 kB/s eta 0:00:00
+#10 82.39 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 90.49    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 15.4 kB/s eta 0:00:00
+#10 90.63 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#10 91.97 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#10 98.70    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 20.9 kB/s eta 0:00:00
+#10 98.90 Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#10 99.75 Downloading sqlalchemy-2.1.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.7 MB)
+#10 176.4    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 121.0 kB/s eta 0:00:00
+#10 176.7 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#10 177.5    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 228.7/228.7 kB 257.0 kB/s eta 0:00:00
+#10 178.1 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#10 178.2    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 2.4 MB/s eta 0:00:00
+#10 178.3 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+#10 178.5    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.6/62.6 kB 327.5 kB/s eta 0:00:00
+#10 179.0 Installing collected packages: typing-extensions, PyMySQL, pycparser, markupsafe, itsdangerous, gunicorn, click, blinker, werkzeug, sqlalchemy, jinja2, cffi, Flask, cryptography, Flask-SQLAlchemy
+#10 185.4 Successfully installed Flask-3.1.1 Flask-SQLAlchemy-3.1.1 PyMySQL-1.1.1 blinker-1.9.0 cffi-2.1.1 click-8.5.1 cryptography-43.0.3 gunicorn-23.0.0 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 pycparser-3.12 sqlalchemy-2.1.10 typing-extensions-4.16.0 werkzeug-3.1.9
+#10 185.4 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#10 186.3 
+#10 186.3 [notice] A new release of pip is available: 24.0 -> 26.3.1
+#10 186.3 [notice] To update, run: pip install --upgrade pip
+#10 DONE 187.3s
+
+#11 [5/5] COPY . .
+#11 DONE 0.2s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 7.9s done
+#12 exporting manifest sha256:9b6934f71ad33daf1bb749f8a6e9176c4884137c37a9714a8359f711ed4abd6c 0.0s done
+#12 exporting config sha256:b7c74ae1ea64a2b4c7d7759c606a6e5a361cb0bb4695975bc9847dc05caafade 0.0s done
+#12 exporting attestation manifest sha256:78aefef145f33514e4dc1f0072524a94a3c778ce76f2ac07ceff392f34ae29a1
+#12 exporting attestation manifest sha256:78aefef145f33514e4dc1f0072524a94a3c778ce76f2ac07ceff392f34ae29a1 0.1s done
+#12 exporting manifest list sha256:8a2bbe1b634834b9c47fe2085fccb75a1bf7cb729c4bbf82938befce71551c5a 0.0s done
+#12 naming to docker.io/library/devopsass-web:latest
+#12 naming to docker.io/library/devopsass-web:latest 0.0s done
+#12 unpacking to docker.io/library/devopsass-web:latest
+#12 unpacking to docker.io/library/devopsass-web:latest 3.4s done
+#12 DONE 11.7s
+
+#13 resolving provenance for metadata file
+#13 DONE 0.1s
+ Image devopsass-web Built 

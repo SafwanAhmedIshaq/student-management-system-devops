@@ -1,0 +1,3 @@
+NAME      IMAGE           COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+sms-db    mysql:8.0       "docker-entrypoint.s…"   db        54 seconds ago   Up 52 seconds (healthy)   0.0.0.0:3306->3306/tcp, [::]:3306->3306/tcp
+sms-web   devopsass-web   "gunicorn --bind 0.0…"   web       53 seconds ago   Up 31 seconds             0.0.0.0:5000->5000/tcp, [::]:5000->5000/tcp

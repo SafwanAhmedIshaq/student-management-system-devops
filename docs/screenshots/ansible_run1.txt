@@ -1,0 +1,25 @@
+=== RUN 1 ===
+
+PLAY [Configure the Student Management System application environment] *********
+
+TASK [Gathering Facts] *********************************************************
+ok: [localhost]
+
+TASK [Install required system packages (dependencies)] *************************
+[WARNING]: Updating cache and auto-installing missing dependency: python3-apt
+changed: [localhost]
+
+TASK [Ensure application directory exists] *************************************
+changed: [localhost]
+
+TASK [Deploy application environment configuration file] ***********************
+changed: [localhost]
+
+TASK [Install Python dependencies for the Student Management System app] *******
+changed: [localhost]
+
+PLAY RECAP *********************************************************************
+localhost                  : ok=5    changed=4    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
+[exited with code 0]
