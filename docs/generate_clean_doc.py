@@ -129,7 +129,12 @@ def main():
     heading(doc, "Task 4: Containerization Using Docker")
     para(doc, "Files: app/Dockerfile, docker-compose.yml (web + MySQL database services, port "
               "mapping 5000:5000 and 3306:3306).")
-    picture(doc, "04_compose_ps.png", "docker compose ps - sms-web and sms-db running (healthy)")
+    para(doc, "docker compose ps", bold=True, size=10.5)
+    code(doc,
+         "NAME      IMAGE           STATUS                    PORTS\n"
+         "sms-db    mysql:8.0       Up (healthy)              0.0.0.0:3306->3306/tcp\n"
+         "sms-web   devopsass-web   Up                        0.0.0.0:5000->5000/tcp"
+         )
     picture(doc, "05_app_add_view.png", "Application running in browser - Add and View")
 
     # ---- Task 5 ----
@@ -182,7 +187,7 @@ def main():
     picture(doc, "07_app_delete.png", "Delete function")
     picture(doc, "10_redeploy.png", "Update + redeploy - heading changed and redeployed, data persisted")
 
-    out_path = os.path.join(BASE, "docs", "Assignment2_Submission_Clean_v2.docx")
+    out_path = os.path.join(BASE, "docs", "Assignment2_Submission_Clean_v3.docx")
     doc.save(out_path)
     print(f"Saved: {out_path}")
 
