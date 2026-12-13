@@ -1,0 +1,3 @@
+* development                    9fa79bc [origin/development] Make Ansible container-runnable, add post-reboot automation + CI/Terraform evidence logs
+  feature/infrastructure-as-code 9a89b13 [origin/feature/infrastructure-as-code] Add Terraform IaC and Ansible configuration management
+  main                           2bdb4e0 [origin/main] Add project README with setup, execution, and submission guide

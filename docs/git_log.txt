@@ -1,0 +1,13 @@
+* 9fa79bc Make Ansible container-runnable, add post-reboot automation + CI/Terraform evidence logs
+*   9535d40 Merge branch 'main' into development (sync README)
+|\  
+| * 2bdb4e0 Add project README with setup, execution, and submission guide
+* |   29a0325 Merge branch 'feature/infrastructure-as-code' into development
+|\ \  
+| |/  
+|/|   
+| * 9a89b13 Add Terraform IaC and Ansible configuration management
+|/  
+* 7c71ea3 Add GitHub Actions CI pipeline
+* 30bf398 Containerize application with Docker and Docker Compose
+* 13dac00 Add Student Management System Flask application with unit tests
