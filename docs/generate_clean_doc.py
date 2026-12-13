@@ -50,6 +50,16 @@ def code(doc, text, size=9):
     return p
 
 
+def read_file(relpath):
+    with open(os.path.join(BASE, relpath), "r", encoding="utf-8", errors="replace") as f:
+        return f.read().rstrip("\n")
+
+
+def code_file(doc, relpath, size=8.5):
+    para(doc, relpath, bold=True, size=10)
+    code(doc, read_file(relpath), size=size)
+
+
 def picture(doc, filename, caption=None, width=6.3):
     if caption:
         cap = para(doc, caption, italic=True, size=9.5)
@@ -117,18 +127,23 @@ def main():
     para(doc, "Workflow file: .github/workflows/ci.yml")
     bullet(doc, "Automates source checkout, dependency install, test run, and Docker build.")
     bullet(doc, "Triggers on every push/PR to main and development.")
+    code_file(doc, ".github/workflows/ci.yml")
     picture(doc, "gh_actions.png", "Successful CI pipeline runs (all green)")
 
     # ---- Task 3 ----
     heading(doc, "Task 3: Automated Testing and Code Quality")
     para(doc, "Test script: tests/test_app.py - 6 test cases covering add, view, update, delete, "
               "index page load, and health check.")
+    code_file(doc, "tests/test_app.py")
+    para(doc, "Execution output", bold=True, size=10.5)
     code(doc, "============================== 6 passed in 2.33s ===============================")
 
     # ---- Task 4 ----
     heading(doc, "Task 4: Containerization Using Docker")
     para(doc, "Files: app/Dockerfile, docker-compose.yml (web + MySQL database services, port "
               "mapping 5000:5000 and 3306:3306).")
+    code_file(doc, "app/Dockerfile")
+    code_file(doc, "docker-compose.yml")
     para(doc, "docker compose ps", bold=True, size=10.5)
     code(doc,
          "NAME      IMAGE           STATUS                    PORTS\n"
@@ -142,6 +157,10 @@ def main():
     para(doc, "Files: terraform/main.tf, variables.tf, outputs.tf, provider.tf - uses the local "
               "Docker provider (kreuzwerker/docker), no paid cloud account required. Defines a "
               "Docker network, volume, two images, and two containers (app + database).")
+    code_file(doc, "terraform/provider.tf")
+    code_file(doc, "terraform/variables.tf")
+    code_file(doc, "terraform/main.tf")
+    code_file(doc, "terraform/outputs.tf")
     bullet(doc, "terraform init / validate - configuration valid, provider installed.")
     bullet(doc, "terraform plan - 6 resources to add.")
     bullet(doc, "terraform apply - Apply complete! Resources: 6 added, 0 changed, 0 destroyed.")
@@ -159,6 +178,8 @@ def main():
     heading(doc, "Task 6: Configuration Management Using Ansible")
     para(doc, "Files: ansible/inventory.ini, ansible/playbook.yml. Automates: installing "
               "dependencies and deploying the application environment configuration file.")
+    code_file(doc, "ansible/inventory.ini")
+    code_file(doc, "ansible/playbook.yml")
     para(doc, "First run - ansible-playbook -i inventory.ini playbook.yml", bold=True, size=10.5)
     code(doc,
          "TASK [Install required system packages (dependencies)] changed: [localhost]\n"
@@ -187,7 +208,7 @@ def main():
     picture(doc, "07_app_delete.png", "Delete function")
     picture(doc, "10_redeploy.png", "Update + redeploy - heading changed and redeployed, data persisted")
 
-    out_path = os.path.join(BASE, "docs", "Assignment2_Submission_Clean_v3.docx")
+    out_path = os.path.join(BASE, "docs", "Assignment2_Submission_Clean_v4.docx")
     doc.save(out_path)
     print(f"Saved: {out_path}")
 
