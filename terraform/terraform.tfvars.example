@@ -1,0 +1,15 @@
+# Copy this file to terraform.tfvars and adjust values as needed.
+# terraform.tfvars is gitignored by default conventions in many teams,
+# but for this assignment it is fine to keep it committed since it
+# contains no real secrets (local-only Docker demo credentials).
+
+network_name       = "sms-network"
+db_volume_name     = "sms-db-data"
+app_image_name     = "student-management-system"
+app_image_tag      = "latest"
+db_name            = "student_db"
+db_user            = "sms_user"
+db_password        = "sms_pass"
+db_root_password   = "rootpass"
+db_external_port   = 3307
+app_external_port  = 5050
