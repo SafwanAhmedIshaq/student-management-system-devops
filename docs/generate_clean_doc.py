@@ -154,8 +154,25 @@ def main():
     heading(doc, "Task 6: Configuration Management Using Ansible")
     para(doc, "Files: ansible/inventory.ini, ansible/playbook.yml. Automates: installing "
               "dependencies and deploying the application environment configuration file.")
-    picture(doc, "08_ansible_run1.png", "First run - tasks applied (changed=4)")
-    picture(doc, "09_ansible_run2.png", "Second run on same target - changed=0 (idempotency proven)")
+    para(doc, "First run - ansible-playbook -i inventory.ini playbook.yml", bold=True, size=10.5)
+    code(doc,
+         "TASK [Install required system packages (dependencies)] changed: [localhost]\n"
+         "TASK [Ensure application directory exists] changed: [localhost]\n"
+         "TASK [Deploy application environment configuration file] changed: [localhost]\n"
+         "TASK [Install Python dependencies for the app] changed: [localhost]\n\n"
+         "PLAY RECAP\n"
+         "localhost : ok=5  changed=4  unreachable=0  failed=0"
+         )
+    para(doc, "Second run on the same target (idempotency check)", bold=True, size=10.5)
+    code(doc,
+         "TASK [Install required system packages (dependencies)] ok: [localhost]\n"
+         "TASK [Ensure application directory exists] ok: [localhost]\n"
+         "TASK [Deploy application environment configuration file] ok: [localhost]\n"
+         "TASK [Install Python dependencies for the app] ok: [localhost]\n\n"
+         "PLAY RECAP\n"
+         "localhost : ok=5  changed=0  unreachable=0  failed=0"
+         )
+    para(doc, "changed=0 on the second run confirms the playbook is idempotent.", italic=True, size=10)
 
     # ---- Task 7 ----
     heading(doc, "Task 7: Application Deployment")
@@ -165,7 +182,7 @@ def main():
     picture(doc, "07_app_delete.png", "Delete function")
     picture(doc, "10_redeploy.png", "Update + redeploy - heading changed and redeployed, data persisted")
 
-    out_path = os.path.join(BASE, "docs", "Assignment2_Submission_Clean.docx")
+    out_path = os.path.join(BASE, "docs", "Assignment2_Submission_Clean_v2.docx")
     doc.save(out_path)
     print(f"Saved: {out_path}")
 
