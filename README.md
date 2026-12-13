@@ -13,6 +13,13 @@ installing the tools, pushing to GitHub, running the pipeline, and taking the
 required screenshots. Follow the tasks in order — each one maps directly to
 a task in the assignment PDF.
 
+> **If Docker Desktop was just installed and Windows asked to enable
+> Virtual Machine Platform / WSL:** restart Windows first, then open
+> PowerShell in this folder and run `.\run-after-reboot.ps1` — it drives
+> Tasks 4, 5, and 6 end-to-end (Docker Compose, Terraform's full lifecycle,
+> and Ansible via a container) and pauses at each step so you can screenshot
+> before continuing.
+
 ---
 
 ## 0. Repository layout
@@ -170,26 +177,36 @@ reachable in a browser at the `app_url` output while it's up.
 
 ## 5. Task 6 — Configuration Management (Ansible)
 
-Ansible's control node doesn't run natively on Windows — install it via **WSL**:
+Ansible's control node doesn't run natively on Windows. Since this machine
+has Docker but no WSL Linux distro, the simplest path is to run Ansible
+**inside a disposable Ubuntu container** that mounts the `ansible/` folder —
+no WSL install needed. This is exactly what [run-after-reboot.ps1](run-after-reboot.ps1)
+automates for you (Task 6 section), or do it manually:
 
 ```powershell
-wsl --install -d Ubuntu        # one-time; reboot if prompted
+docker run -d --name ansible-control -v "${PWD}/ansible:/ansible" ubuntu:22.04 sleep infinity
+docker exec ansible-control bash -c "apt-get update -qq && apt-get install -y -qq ansible python3-pip"
+
+# First run - expect changed > 0
+docker exec -w /ansible ansible-control ansible-playbook -i inventory.ini playbook.yml
+
+# Second run - expect changed=0, proving idempotency
+docker exec -w /ansible ansible-control ansible-playbook -i inventory.ini playbook.yml
+
+docker rm -f ansible-control
 ```
 
-Then inside the Ubuntu/WSL shell:
-
-```bash
-sudo apt update && sudo apt install -y ansible
-cd "/mnt/c/SAFI PERSONAL/UNI RELATED/ASSIGMENTS/Dev Ops Ass/ansible"
-ansible-playbook -i inventory.ini playbook.yml --ask-become-pass
-```
+(If you'd rather use real WSL: `wsl --install -d Ubuntu`, reboot, then inside
+Ubuntu: `sudo apt update && sudo apt install -y ansible` and run
+`ansible-playbook -i inventory.ini playbook.yml` from the mounted `/mnt/c/...` path.)
 
 [ansible/inventory.ini](ansible/inventory.ini) targets `localhost`.
 [ansible/playbook.yml](ansible/playbook.yml) automates:
-1. Installing dependencies (`python3-pip`, `docker.io`, `docker-compose`).
+1. Installing dependencies (`python3-pip`, `git`, `curl`).
 2. Creating the app directory and deploying a templated `.env` config file
    (configuring the application environment).
-3. Ensuring the Docker service is enabled/running.
+3. Installing the app's Python dependencies (Flask, Flask-SQLAlchemy, PyMySQL)
+   via the `pip` module.
 
 **Demonstrate idempotency:** run the exact same command a second time. The
 recap at the bottom should show `changed=0` (or very low) for most/all tasks,

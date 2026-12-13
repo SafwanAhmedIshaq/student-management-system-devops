@@ -1,0 +1,404 @@
+build-and-test	Set up job	﻿2026-12-13T17:09:41.9700928Z Current runner version: '2.338.2'
+build-and-test	Set up job	2026-12-13T17:09:41.9720465Z ##[group]Runner Image Provisioner
+build-and-test	Set up job	2026-12-13T17:09:41.9721084Z Hosted Compute Agent
+build-and-test	Set up job	2026-12-13T17:09:41.9721552Z Version: 20261111.635
+build-and-test	Set up job	2026-12-13T17:09:41.9722008Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build-and-test	Set up job	2026-12-13T17:09:41.9722517Z Build Date: 2026-11-11T01:49:01Z
+build-and-test	Set up job	2026-12-13T17:09:41.9722996Z Worker ID: {abbdfa02-3c9e-40c2-91a7-52fe51cbcbac}
+build-and-test	Set up job	2026-12-13T17:09:41.9723480Z Region: centralus
+build-and-test	Set up job	2026-12-13T17:09:41.9723904Z Cloud: Azure
+build-and-test	Set up job	2026-12-13T17:09:41.9724287Z ##[endgroup]
+build-and-test	Set up job	2026-12-13T17:09:41.9725105Z ##[group]Operating System
+build-and-test	Set up job	2026-12-13T17:09:41.9725533Z Ubuntu
+build-and-test	Set up job	2026-12-13T17:09:41.9726116Z 26.04.1
+build-and-test	Set up job	2026-12-13T17:09:41.9726490Z LTS
+build-and-test	Set up job	2026-12-13T17:09:41.9726847Z ##[endgroup]
+build-and-test	Set up job	2026-12-13T17:09:41.9727567Z ##[group]Runner Image
+build-and-test	Set up job	2026-12-13T17:09:41.9727997Z Image: ubuntu-26.04
+build-and-test	Set up job	2026-12-13T17:09:41.9728406Z Version: 20261129.15.1
+build-and-test	Set up job	2026-12-13T17:09:41.9729167Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+build-and-test	Set up job	2026-12-13T17:09:41.9730380Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+build-and-test	Set up job	2026-12-13T17:09:41.9731027Z ##[endgroup]
+build-and-test	Set up job	2026-12-13T17:09:41.9731918Z ##[group]GITHUB_TOKEN Permissions
+build-and-test	Set up job	2026-12-13T17:09:41.9733537Z Contents: read
+build-and-test	Set up job	2026-12-13T17:09:41.9734014Z Metadata: read
+build-and-test	Set up job	2026-12-13T17:09:41.9734479Z Packages: read
+build-and-test	Set up job	2026-12-13T17:09:41.9734863Z ##[endgroup]
+build-and-test	Set up job	2026-12-13T17:09:41.9736627Z Secret source: Actions
+build-and-test	Set up job	2026-12-13T17:09:41.9737302Z Cache mode: write
+build-and-test	Set up job	2026-12-13T17:09:41.9737784Z Prepare workflow directory
+build-and-test	Set up job	2026-12-13T17:09:41.9972344Z Prepare all required actions
+build-and-test	Set up job	2026-12-13T17:09:42.0024138Z Getting action download info
+build-and-test	Set up job	2026-12-13T17:09:42.3226085Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build-and-test	Set up job	2026-12-13T17:09:42.3840846Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+build-and-test	Set up job	2026-12-13T17:09:42.5216752Z Complete job name: build-and-test
+build-and-test	Checkout source code	﻿2026-12-13T17:09:42.5788315Z ##[group]Run actions/checkout@v4
+build-and-test	Checkout source code	2026-12-13T17:09:42.5788937Z with:
+build-and-test	Checkout source code	2026-12-13T17:09:42.5789391Z   repository: SafwanAhmedIshaq/student-management-system-devops
+build-and-test	Checkout source code	2026-12-13T17:09:42.5792130Z   token: ***
+build-and-test	Checkout source code	2026-12-13T17:09:42.5792486Z   ssh-strict: true
+build-and-test	Checkout source code	2026-12-13T17:09:42.5792887Z   ssh-user: git
+build-and-test	Checkout source code	2026-12-13T17:09:42.5793270Z   persist-credentials: true
+build-and-test	Checkout source code	2026-12-13T17:09:42.5793663Z   clean: true
+build-and-test	Checkout source code	2026-12-13T17:09:42.5794054Z   sparse-checkout-cone-mode: true
+build-and-test	Checkout source code	2026-12-13T17:09:42.5794467Z   fetch-depth: 1
+build-and-test	Checkout source code	2026-12-13T17:09:42.5794812Z   fetch-tags: false
+build-and-test	Checkout source code	2026-12-13T17:09:42.5795196Z   show-progress: true
+build-and-test	Checkout source code	2026-12-13T17:09:42.5795822Z   lfs: false
+build-and-test	Checkout source code	2026-12-13T17:09:42.5796225Z   submodules: false
+build-and-test	Checkout source code	2026-12-13T17:09:42.5796592Z   set-safe-directory: true
+build-and-test	Checkout source code	2026-12-13T17:09:42.5796985Z   allow-unsafe-pr-checkout: false
+build-and-test	Checkout source code	2026-12-13T17:09:42.5797539Z ##[endgroup]
+build-and-test	Checkout source code	2026-12-13T17:09:42.8169517Z Syncing repository: SafwanAhmedIshaq/student-management-system-devops
+build-and-test	Checkout source code	2026-12-13T17:09:42.8171629Z ##[group]Getting Git version info
+build-and-test	Checkout source code	2026-12-13T17:09:42.8172735Z Working directory is '/home/runner/work/student-management-system-devops/student-management-system-devops'
+build-and-test	Checkout source code	2026-12-13T17:09:42.8173964Z [command]/usr/bin/git version
+build-and-test	Checkout source code	2026-12-13T17:09:42.8174410Z git version 2.56.1
+build-and-test	Checkout source code	2026-12-13T17:09:42.8176388Z ##[endgroup]
+build-and-test	Checkout source code	2026-12-13T17:09:42.8183449Z Temporarily overriding HOME='/home/runner/work/_temp/5099f81e-5fdf-4239-815b-e19c9cd7ae8a' before making global git config changes
+build-and-test	Checkout source code	2026-12-13T17:09:42.8185182Z Adding repository directory to the temporary git global config as a safe directory
+build-and-test	Checkout source code	2026-12-13T17:09:42.8187911Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/student-management-system-devops/student-management-system-devops
+build-and-test	Checkout source code	2026-12-13T17:09:42.8244279Z Deleting the contents of '/home/runner/work/student-management-system-devops/student-management-system-devops'
+build-and-test	Checkout source code	2026-12-13T17:09:42.8246961Z ##[group]Initializing the repository
+build-and-test	Checkout source code	2026-12-13T17:09:42.8251710Z [command]/usr/bin/git init /home/runner/work/student-management-system-devops/student-management-system-devops
+build-and-test	Checkout source code	2026-12-13T17:09:42.8335851Z hint: Using 'master' as the name for the initial branch. This default branch name
+build-and-test	Checkout source code	2026-12-13T17:09:42.8337832Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build-and-test	Checkout source code	2026-12-13T17:09:42.8339523Z hint: to use in all of your new repositories, which will suppress this warning,
+build-and-test	Checkout source code	2026-12-13T17:09:42.8341086Z hint: call:
+build-and-test	Checkout source code	2026-12-13T17:09:42.8342101Z hint:
+build-and-test	Checkout source code	2026-12-13T17:09:42.8343217Z hint: 	git config --global init.defaultBranch <name>
+build-and-test	Checkout source code	2026-12-13T17:09:42.8344372Z hint:
+build-and-test	Checkout source code	2026-12-13T17:09:42.8345391Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build-and-test	Checkout source code	2026-12-13T17:09:42.8347000Z hint: 'development'. The just-created branch can be renamed via this command:
+build-and-test	Checkout source code	2026-12-13T17:09:42.8348150Z hint:
+build-and-test	Checkout source code	2026-12-13T17:09:42.8348926Z hint: 	git branch -m <name>
+build-and-test	Checkout source code	2026-12-13T17:09:42.8349781Z hint:
+build-and-test	Checkout source code	2026-12-13T17:09:42.8350824Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build-and-test	Checkout source code	2026-12-13T17:09:42.8352775Z Initialized empty Git repository in /home/runner/work/student-management-system-devops/student-management-system-devops/.git/
+build-and-test	Checkout source code	2026-12-13T17:09:42.8356942Z [command]/usr/bin/git remote add origin https://github.com/SafwanAhmedIshaq/student-management-system-devops
+build-and-test	Checkout source code	2026-12-13T17:09:42.8410745Z ##[endgroup]
+build-and-test	Checkout source code	2026-12-13T17:09:42.8411881Z ##[group]Disabling automatic garbage collection
+build-and-test	Checkout source code	2026-12-13T17:09:42.8413435Z [command]/usr/bin/git config --local gc.auto 0
+build-and-test	Checkout source code	2026-12-13T17:09:42.8497074Z ##[endgroup]
+build-and-test	Checkout source code	2026-12-13T17:09:42.8498121Z ##[group]Setting up auth
+build-and-test	Checkout source code	2026-12-13T17:09:42.8507902Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-and-test	Checkout source code	2026-12-13T17:09:42.8532014Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-and-test	Checkout source code	2026-12-13T17:09:42.8905271Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-and-test	Checkout source code	2026-12-13T17:09:42.8927104Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-and-test	Checkout source code	2026-12-13T17:09:42.9101294Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-and-test	Checkout source code	2026-12-13T17:09:42.9123944Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-and-test	Checkout source code	2026-12-13T17:09:42.9293697Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build-and-test	Checkout source code	2026-12-13T17:09:42.9326207Z ##[endgroup]
+build-and-test	Checkout source code	2026-12-13T17:09:42.9327153Z ##[group]Fetching the repository
+build-and-test	Checkout source code	2026-12-13T17:09:42.9333012Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2bdb4e06d0ffcd40b1505dbafed7fb4964966b90:refs/remotes/origin/main
+build-and-test	Checkout source code	2026-12-13T17:09:43.1457314Z From https://github.com/SafwanAhmedIshaq/student-management-system-devops
+build-and-test	Checkout source code	2026-12-13T17:09:43.1458540Z  * [new ref]         2bdb4e06d0ffcd40b1505dbafed7fb4964966b90 -> origin/main
+build-and-test	Checkout source code	2026-12-13T17:09:43.1467914Z ##[endgroup]
+build-and-test	Checkout source code	2026-12-13T17:09:43.1468707Z ##[group]Determining the checkout info
+build-and-test	Checkout source code	2026-12-13T17:09:43.1469801Z ##[endgroup]
+build-and-test	Checkout source code	2026-12-13T17:09:43.1470483Z [command]/usr/bin/git sparse-checkout disable
+build-and-test	Checkout source code	2026-12-13T17:09:43.1517853Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build-and-test	Checkout source code	2026-12-13T17:09:43.1542009Z ##[group]Checking out the ref
+build-and-test	Checkout source code	2026-12-13T17:09:43.1552882Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build-and-test	Checkout source code	2026-12-13T17:09:43.1612142Z Switched to a new branch 'main'
+build-and-test	Checkout source code	2026-12-13T17:09:43.1616824Z branch 'main' set up to track 'origin/main'.
+build-and-test	Checkout source code	2026-12-13T17:09:43.1619686Z ##[endgroup]
+build-and-test	Checkout source code	2026-12-13T17:09:43.1650649Z [command]/usr/bin/git log -1 --format=%H
+build-and-test	Checkout source code	2026-12-13T17:09:43.1667641Z 2bdb4e06d0ffcd40b1505dbafed7fb4964966b90
+build-and-test	Set up Python	﻿2026-12-13T17:09:43.1924705Z ##[group]Run actions/setup-python@v5
+build-and-test	Set up Python	2026-12-13T17:09:43.1925476Z with:
+build-and-test	Set up Python	2026-12-13T17:09:43.1926123Z   python-version: 3.11
+build-and-test	Set up Python	2026-12-13T17:09:43.1926634Z   check-latest: false
+build-and-test	Set up Python	2026-12-13T17:09:43.1929687Z   token: ***
+build-and-test	Set up Python	2026-12-13T17:09:43.1930181Z   update-environment: true
+build-and-test	Set up Python	2026-12-13T17:09:43.1930677Z   allow-prereleases: false
+build-and-test	Set up Python	2026-12-13T17:09:43.1931116Z   freethreaded: false
+build-and-test	Set up Python	2026-12-13T17:09:43.1931595Z ##[endgroup]
+build-and-test	Set up Python	2026-12-13T17:09:43.2923669Z ##[group]Installed versions
+build-and-test	Set up Python	2026-12-13T17:09:43.3097758Z (node:2181) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-and-test	Set up Python	2026-12-13T17:09:43.3099452Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-and-test	Set up Python	2026-12-13T17:09:43.3100306Z Successfully set up CPython (3.11.18)
+build-and-test	Set up Python	2026-12-13T17:09:43.3101368Z ##[endgroup]
+build-and-test	Install application dependencies	﻿2026-12-13T17:09:43.3210139Z ##[group]Run python -m pip install --upgrade pip
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3211072Z ^[[36;1mpython -m pip install --upgrade pip^[[0m
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3212308Z ^[[36;1mpip install -r app/requirements.txt^[[0m
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3212997Z ^[[36;1mpip install pytest^[[0m
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3254196Z shell: /usr/bin/bash -e {0}
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3254810Z env:
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3255454Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3256531Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3257375Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3258119Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3258877Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3259644Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+build-and-test	Install application dependencies	2026-12-13T17:09:43.3260319Z ##[endgroup]
+build-and-test	Install application dependencies	2026-12-13T17:09:43.8596423Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (26.3)
+build-and-test	Install application dependencies	2026-12-13T17:09:43.9368248Z Collecting pip
+build-and-test	Install application dependencies	2026-12-13T17:09:43.9863731Z   Downloading pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:44.0002072Z Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+build-and-test	Install application dependencies	2026-12-13T17:09:44.0609748Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 49.3 MB/s  0:00:00
+build-and-test	Install application dependencies	2026-12-13T17:09:44.1079793Z Installing collected packages: pip
+build-and-test	Install application dependencies	2026-12-13T17:09:44.1080845Z   Attempting uninstall: pip
+build-and-test	Install application dependencies	2026-12-13T17:09:44.1088811Z     Found existing installation: pip 26.3
+build-and-test	Install application dependencies	2026-12-13T17:09:44.1450774Z     Uninstalling pip-26.3:
+build-and-test	Install application dependencies	2026-12-13T17:09:44.1484973Z       Successfully uninstalled pip-26.3
+build-and-test	Install application dependencies	2026-12-13T17:09:44.9026547Z Successfully installed pip-26.3.1
+build-and-test	Install application dependencies	2026-12-13T17:09:45.2007406Z Collecting Flask==3.1.1 (from -r app/requirements.txt (line 1))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.2437517Z   Downloading flask-3.1.1-py3-none-any.whl.metadata (3.0 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:45.2772559Z Collecting Flask-SQLAlchemy==3.1.1 (from -r app/requirements.txt (line 2))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.2877745Z   Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl.metadata (3.4 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:45.3092386Z Collecting PyMySQL==1.1.1 (from -r app/requirements.txt (line 3))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.3197352Z   Downloading PyMySQL-1.1.1-py3-none-any.whl.metadata (4.4 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:45.4726200Z Collecting cryptography==43.0.3 (from -r app/requirements.txt (line 4))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.4870094Z   Downloading cryptography-43.0.3-cp39-abi3-manylinux_2_28_x86_64.whl.metadata (5.4 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:45.5091064Z Collecting gunicorn==23.0.0 (from -r app/requirements.txt (line 5))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.5193176Z   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:45.5390433Z Collecting blinker>=1.9.0 (from Flask==3.1.1->-r app/requirements.txt (line 1))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.5492060Z   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:45.5696865Z Collecting click>=8.1.3 (from Flask==3.1.1->-r app/requirements.txt (line 1))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.5798583Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:45.5976533Z Collecting itsdangerous>=2.2.0 (from Flask==3.1.1->-r app/requirements.txt (line 1))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.6078103Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:45.6271213Z Collecting jinja2>=3.1.2 (from Flask==3.1.1->-r app/requirements.txt (line 1))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.6372742Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:45.6796946Z Collecting markupsafe>=2.1.1 (from Flask==3.1.1->-r app/requirements.txt (line 1))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.6900929Z   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:45.7121270Z Collecting werkzeug>=3.1.0 (from Flask==3.1.1->-r app/requirements.txt (line 1))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.7225923Z   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:45.9283426Z Collecting sqlalchemy>=2.0.16 (from Flask-SQLAlchemy==3.1.1->-r app/requirements.txt (line 2))
+build-and-test	Install application dependencies	2026-12-13T17:09:45.9392100Z   Downloading sqlalchemy-2.1.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.0136454Z Collecting cffi>=1.12 (from cryptography==43.0.3->-r app/requirements.txt (line 4))
+build-and-test	Install application dependencies	2026-12-13T17:09:46.0242940Z   Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.2176140Z Collecting packaging (from gunicorn==23.0.0->-r app/requirements.txt (line 5))
+build-and-test	Install application dependencies	2026-12-13T17:09:46.2283933Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.2479096Z Collecting pycparser (from cffi>=1.12->cryptography==43.0.3->-r app/requirements.txt (line 4))
+build-and-test	Install application dependencies	2026-12-13T17:09:46.2587134Z   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.2818580Z Collecting typing-extensions>=4.6.0 (from sqlalchemy>=2.0.16->Flask-SQLAlchemy==3.1.1->-r app/requirements.txt (line 2))
+build-and-test	Install application dependencies	2026-12-13T17:09:46.2920399Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.3059491Z Downloading flask-3.1.1-py3-none-any.whl (103 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.3310027Z Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl (25 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.3432057Z Downloading PyMySQL-1.1.1-py3-none-any.whl (44 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.3559952Z Downloading cryptography-43.0.3-cp39-abi3-manylinux_2_28_x86_64.whl (4.0 MB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.4118653Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 87.5 MB/s  0:00:00
+build-and-test	Install application dependencies	2026-12-13T17:09:46.4226185Z Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.4357177Z Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.4480468Z Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (217 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.4611606Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.4736199Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.4856534Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.4985706Z Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.5106865Z Downloading sqlalchemy-2.1.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.7 MB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.5451748Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 135.7 MB/s  0:00:00
+build-and-test	Install application dependencies	2026-12-13T17:09:46.5555551Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.5679743Z Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.5813597Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.5941552Z Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:46.6416396Z Installing collected packages: typing-extensions, PyMySQL, pycparser, packaging, markupsafe, itsdangerous, click, blinker, werkzeug, sqlalchemy, jinja2, gunicorn, cffi, Flask, cryptography, Flask-SQLAlchemy
+build-and-test	Install application dependencies	2026-12-13T17:09:47.8224040Z 
+build-and-test	Install application dependencies	2026-12-13T17:09:47.8234034Z Successfully installed Flask-3.1.1 Flask-SQLAlchemy-3.1.1 PyMySQL-1.1.1 blinker-1.9.0 cffi-2.1.1 click-8.5.1 cryptography-43.0.3 gunicorn-23.0.0 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.4 pycparser-3.12 sqlalchemy-2.1.10 typing-extensions-4.16.0 werkzeug-3.1.9
+build-and-test	Install application dependencies	2026-12-13T17:09:48.1784633Z Collecting pytest
+build-and-test	Install application dependencies	2026-12-13T17:09:48.2238919Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.2477043Z Collecting iniconfig>=2 (from pytest)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.2607744Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.2640396Z Requirement already satisfied: packaging>=24 in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (from pytest) (26.4)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.2840032Z Collecting pluggy<2,>=1.6 (from pytest)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.2967524Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.3229410Z Collecting pygments>=2.15 (from pytest)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.3357506Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.3520093Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.4055069Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.4205473Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.4356445Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+build-and-test	Install application dependencies	2026-12-13T17:09:48.4762368Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 27.3 MB/s  0:00:00
+build-and-test	Install application dependencies	2026-12-13T17:09:48.5167751Z Installing collected packages: pygments, pluggy, iniconfig, pytest
+build-and-test	Install application dependencies	2026-12-13T17:09:49.0536857Z 
+build-and-test	Install application dependencies	2026-12-13T17:09:49.0545926Z Successfully installed iniconfig-2.3.1 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+build-and-test	Run automated tests	﻿2026-12-13T17:09:49.1106824Z ##[group]Run pytest tests/ -v
+build-and-test	Run automated tests	2026-12-13T17:09:49.1107144Z ^[[36;1mpytest tests/ -v^[[0m
+build-and-test	Run automated tests	2026-12-13T17:09:49.1127139Z shell: /usr/bin/bash -e {0}
+build-and-test	Run automated tests	2026-12-13T17:09:49.1127474Z env:
+build-and-test	Run automated tests	2026-12-13T17:09:49.1127752Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Run automated tests	2026-12-13T17:09:49.1128134Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+build-and-test	Run automated tests	2026-12-13T17:09:49.1128554Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Run automated tests	2026-12-13T17:09:49.1128892Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Run automated tests	2026-12-13T17:09:49.1129240Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Run automated tests	2026-12-13T17:09:49.1129599Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+build-and-test	Run automated tests	2026-12-13T17:09:49.1129890Z ##[endgroup]
+build-and-test	Run automated tests	2026-12-13T17:09:49.3540756Z ============================= test session starts ==============================
+build-and-test	Run automated tests	2026-12-13T17:09:49.3542043Z platform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+build-and-test	Run automated tests	2026-12-13T17:09:49.3542833Z cachedir: .pytest_cache
+build-and-test	Run automated tests	2026-12-13T17:09:49.3543418Z rootdir: /home/runner/work/student-management-system-devops/student-management-system-devops
+build-and-test	Run automated tests	2026-12-13T17:09:49.5806306Z collecting ... collected 6 items
+build-and-test	Run automated tests	2026-12-13T17:09:49.5806767Z 
+build-and-test	Run automated tests	2026-12-13T17:09:49.5907621Z tests/test_app.py::test_index_page_loads PASSED                          [ 16%]
+build-and-test	Run automated tests	2026-12-13T17:09:49.5983574Z tests/test_app.py::test_add_student PASSED                               [ 33%]
+build-and-test	Run automated tests	2026-12-13T17:09:49.6056992Z tests/test_app.py::test_view_all_students PASSED                         [ 50%]
+build-and-test	Run automated tests	2026-12-13T17:09:49.6149489Z tests/test_app.py::test_update_student PASSED                            [ 66%]
+build-and-test	Run automated tests	2026-12-13T17:09:49.6231028Z tests/test_app.py::test_delete_student PASSED                            [ 83%]
+build-and-test	Run automated tests	2026-12-13T17:09:49.6575700Z tests/test_app.py::test_health_check PASSED                              [100%]
+build-and-test	Run automated tests	2026-12-13T17:09:49.6575999Z 
+build-and-test	Run automated tests	2026-12-13T17:09:49.6576199Z ============================== 6 passed in 0.27s ===============================
+build-and-test	Build Docker image	﻿2026-12-13T17:09:49.7345535Z ##[group]Run docker build -t student-management-system:ci ./app
+build-and-test	Build Docker image	2026-12-13T17:09:49.7346128Z ^[[36;1mdocker build -t student-management-system:ci ./app^[[0m
+build-and-test	Build Docker image	2026-12-13T17:09:49.7364171Z shell: /usr/bin/bash -e {0}
+build-and-test	Build Docker image	2026-12-13T17:09:49.7364430Z env:
+build-and-test	Build Docker image	2026-12-13T17:09:49.7364756Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Build Docker image	2026-12-13T17:09:49.7365274Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+build-and-test	Build Docker image	2026-12-13T17:09:49.7365799Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Build Docker image	2026-12-13T17:09:49.7366206Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Build Docker image	2026-12-13T17:09:49.7366521Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+build-and-test	Build Docker image	2026-12-13T17:09:49.7366885Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+build-and-test	Build Docker image	2026-12-13T17:09:49.7367191Z ##[endgroup]
+build-and-test	Build Docker image	2026-12-13T17:09:50.2450285Z #0 building with "default" instance using docker driver
+build-and-test	Build Docker image	2026-12-13T17:09:50.2450571Z 
+build-and-test	Build Docker image	2026-12-13T17:09:50.2450699Z #1 [internal] load build definition from Dockerfile
+build-and-test	Build Docker image	2026-12-13T17:09:50.2451731Z #1 transferring dockerfile: 248B done
+build-and-test	Build Docker image	2026-12-13T17:09:50.2452004Z #1 DONE 0.0s
+build-and-test	Build Docker image	2026-12-13T17:09:50.2452217Z 
+build-and-test	Build Docker image	2026-12-13T17:09:50.2452376Z #2 [auth] library/python:pull token for registry-1.docker.io
+build-and-test	Build Docker image	2026-12-13T17:09:50.3952092Z #2 DONE 0.0s
+build-and-test	Build Docker image	2026-12-13T17:09:50.3952421Z 
+build-and-test	Build Docker image	2026-12-13T17:09:50.3952639Z #3 [internal] load metadata for docker.io/library/python:3.11-slim
+build-and-test	Build Docker image	2026-12-13T17:09:50.7407031Z #3 DONE 0.6s
+build-and-test	Build Docker image	2026-12-13T17:09:50.8489254Z 
+build-and-test	Build Docker image	2026-12-13T17:09:50.8490230Z #4 [internal] load .dockerignore
+build-and-test	Build Docker image	2026-12-13T17:09:50.8490916Z #4 transferring context: 2B done
+build-and-test	Build Docker image	2026-12-13T17:09:50.8491429Z #4 DONE 0.0s
+build-and-test	Build Docker image	2026-12-13T17:09:50.8491638Z 
+build-and-test	Build Docker image	2026-12-13T17:09:50.8491796Z #5 [internal] load build context
+build-and-test	Build Docker image	2026-12-13T17:09:50.8492283Z #5 transferring context: 25.80kB done
+build-and-test	Build Docker image	2026-12-13T17:09:50.8492678Z #5 DONE 0.0s
+build-and-test	Build Docker image	2026-12-13T17:09:50.8492829Z 
+build-and-test	Build Docker image	2026-12-13T17:09:50.8493310Z #6 [1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+build-and-test	Build Docker image	2026-12-13T17:09:50.8494266Z #6 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.0s done
+build-and-test	Build Docker image	2026-12-13T17:09:50.8495177Z #6 sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea 248B / 248B 0.1s done
+build-and-test	Build Docker image	2026-12-13T17:09:50.9932418Z #6 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 0B / 14.47MB 0.2s
+build-and-test	Build Docker image	2026-12-13T17:09:50.9933444Z #6 sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 1.29MB / 1.29MB 0.2s done
+build-and-test	Build Docker image	2026-12-13T17:09:50.9934226Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+build-and-test	Build Docker image	2026-12-13T17:09:51.0990408Z #6 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 14.47MB / 14.47MB 0.3s done
+build-and-test	Build Docker image	2026-12-13T17:09:51.0991405Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 28.31MB / 29.84MB 0.3s
+build-and-test	Build Docker image	2026-12-13T17:09:51.2495167Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.5s
+build-and-test	Build Docker image	2026-12-13T17:09:51.4119070Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.5s done
+build-and-test	Build Docker image	2026-12-13T17:09:51.4119944Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+build-and-test	Build Docker image	2026-12-13T17:09:51.9416193Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.7s done
+build-and-test	Build Docker image	2026-12-13T17:09:51.9417055Z #6 DONE 1.2s
+build-and-test	Build Docker image	2026-12-13T17:09:52.0917855Z 
+build-and-test	Build Docker image	2026-12-13T17:09:52.0919018Z #6 [1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+build-and-test	Build Docker image	2026-12-13T17:09:52.0919613Z #6 extracting sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4
+build-and-test	Build Docker image	2026-12-13T17:09:52.4004464Z #6 extracting sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 0.5s done
+build-and-test	Build Docker image	2026-12-13T17:09:52.4005151Z #6 DONE 1.6s
+build-and-test	Build Docker image	2026-12-13T17:09:52.5512783Z 
+build-and-test	Build Docker image	2026-12-13T17:09:52.5513622Z #6 [1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+build-and-test	Build Docker image	2026-12-13T17:09:52.5514686Z #6 extracting sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808
+build-and-test	Build Docker image	2026-12-13T17:09:52.6613755Z #6 extracting sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 0.3s done
+build-and-test	Build Docker image	2026-12-13T17:09:52.6614734Z #6 DONE 1.9s
+build-and-test	Build Docker image	2026-12-13T17:09:52.8189291Z 
+build-and-test	Build Docker image	2026-12-13T17:09:52.8190288Z #6 [1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+build-and-test	Build Docker image	2026-12-13T17:09:52.8191143Z #6 extracting sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea done
+build-and-test	Build Docker image	2026-12-13T17:09:52.8191524Z #6 DONE 1.9s
+build-and-test	Build Docker image	2026-12-13T17:09:52.8191616Z 
+build-and-test	Build Docker image	2026-12-13T17:09:52.8191762Z #7 [2/5] WORKDIR /app
+build-and-test	Build Docker image	2026-12-13T17:09:54.4060053Z #7 DONE 1.7s
+build-and-test	Build Docker image	2026-12-13T17:09:54.5869496Z 
+build-and-test	Build Docker image	2026-12-13T17:09:54.5870107Z #8 [3/5] COPY requirements.txt .
+build-and-test	Build Docker image	2026-12-13T17:09:54.5870501Z #8 DONE 0.0s
+build-and-test	Build Docker image	2026-12-13T17:09:54.5870760Z 
+build-and-test	Build Docker image	2026-12-13T17:09:54.5870905Z #9 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+build-and-test	Build Docker image	2026-12-13T17:09:55.5049640Z #9 1.068 Collecting Flask==3.1.1 (from -r requirements.txt (line 1))
+build-and-test	Build Docker image	2026-12-13T17:09:55.6097102Z #9 1.112   Downloading flask-3.1.1-py3-none-any.whl.metadata (3.0 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:55.6097969Z #9 1.137 Collecting Flask-SQLAlchemy==3.1.1 (from -r requirements.txt (line 2))
+build-and-test	Build Docker image	2026-12-13T17:09:55.6098697Z #9 1.147   Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl.metadata (3.4 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:55.6099300Z #9 1.173 Collecting PyMySQL==1.1.1 (from -r requirements.txt (line 3))
+build-and-test	Build Docker image	2026-12-13T17:09:55.7702066Z #9 1.183   Downloading PyMySQL-1.1.1-py3-none-any.whl.metadata (4.4 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:55.8296642Z #9 1.393 Collecting cryptography==43.0.3 (from -r requirements.txt (line 4))
+build-and-test	Build Docker image	2026-12-13T17:09:55.9399767Z #9 1.403   Downloading cryptography-43.0.3-cp39-abi3-manylinux_2_28_x86_64.whl.metadata (5.4 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:55.9400634Z #9 1.432 Collecting gunicorn==23.0.0 (from -r requirements.txt (line 5))
+build-and-test	Build Docker image	2026-12-13T17:09:55.9401490Z #9 1.441   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:55.9402148Z #9 1.466 Collecting blinker>=1.9.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+build-and-test	Build Docker image	2026-12-13T17:09:55.9402645Z #9 1.476   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:55.9403120Z #9 1.503 Collecting click>=8.1.3 (from Flask==3.1.1->-r requirements.txt (line 1))
+build-and-test	Build Docker image	2026-12-13T17:09:56.0888491Z #9 1.513   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.0889318Z #9 1.535 Collecting itsdangerous>=2.2.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+build-and-test	Build Docker image	2026-12-13T17:09:56.0889939Z #9 1.545   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.0890621Z #9 1.569 Collecting jinja2>=3.1.2 (from Flask==3.1.1->-r requirements.txt (line 1))
+build-and-test	Build Docker image	2026-12-13T17:09:56.0891120Z #9 1.579   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.0891604Z #9 1.652 Collecting markupsafe>=2.1.1 (from Flask==3.1.1->-r requirements.txt (line 1))
+build-and-test	Build Docker image	2026-12-13T17:09:56.2921458Z #9 1.662   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.2922140Z #9 1.696 Collecting werkzeug>=3.1.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+build-and-test	Build Docker image	2026-12-13T17:09:56.2922779Z #9 1.705   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.4144255Z #9 1.978 Collecting sqlalchemy>=2.0.16 (from Flask-SQLAlchemy==3.1.1->-r requirements.txt (line 2))
+build-and-test	Build Docker image	2026-12-13T17:09:56.5479904Z #9 1.988   Downloading sqlalchemy-2.1.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.5480613Z #9 2.111 Collecting cffi>=1.12 (from cryptography==43.0.3->-r requirements.txt (line 4))
+build-and-test	Build Docker image	2026-12-13T17:09:56.6516178Z #9 2.121   Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.6517110Z #9 2.128 Requirement already satisfied: packaging in /usr/local/lib/python3.11/site-packages (from gunicorn==23.0.0->-r requirements.txt (line 5)) (26.4)
+build-and-test	Build Docker image	2026-12-13T17:09:56.6518354Z #9 2.151 Collecting pycparser (from cffi>=1.12->cryptography==43.0.3->-r requirements.txt (line 4))
+build-and-test	Build Docker image	2026-12-13T17:09:56.6518843Z #9 2.161   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.6519450Z #9 2.206 Collecting typing-extensions>=4.6.0 (from sqlalchemy>=2.0.16->Flask-SQLAlchemy==3.1.1->-r requirements.txt (line 2))
+build-and-test	Build Docker image	2026-12-13T17:09:56.6519963Z #9 2.215   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.7555443Z #9 2.231 Downloading flask-3.1.1-py3-none-any.whl (103 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.7556887Z #9 2.244    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 103.3/103.3 kB 8.8 MB/s eta 0:00:00
+build-and-test	Build Docker image	2026-12-13T17:09:56.7557417Z #9 2.254 Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl (25 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.7557960Z #9 2.268 Downloading PyMySQL-1.1.1-py3-none-any.whl (44 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.7558517Z #9 2.270    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.0/45.0 kB 528.7 MB/s eta 0:00:00
+build-and-test	Build Docker image	2026-12-13T17:09:56.7558958Z #9 2.279 Downloading cryptography-43.0.3-cp39-abi3-manylinux_2_28_x86_64.whl (4.0 MB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.8594009Z #9 2.319    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 103.9 MB/s eta 0:00:00
+build-and-test	Build Docker image	2026-12-13T17:09:56.8594927Z #9 2.329 Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.8595879Z #9 2.330    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 85.0/85.0 kB 628.6 MB/s eta 0:00:00
+build-and-test	Build Docker image	2026-12-13T17:09:56.8596503Z #9 2.340 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.8597153Z #9 2.350 Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (217 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.8597872Z #9 2.351    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 217.8/217.8 kB 732.8 MB/s eta 0:00:00
+build-and-test	Build Docker image	2026-12-13T17:09:56.8598405Z #9 2.361 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.8598977Z #9 2.362    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 645.7 MB/s eta 0:00:00
+build-and-test	Build Docker image	2026-12-13T17:09:56.8599506Z #9 2.372 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.8600049Z #9 2.382 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.8600645Z #9 2.384    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 686.9 MB/s eta 0:00:00
+build-and-test	Build Docker image	2026-12-13T17:09:56.8601434Z #9 2.393 Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.8602423Z #9 2.403 Downloading sqlalchemy-2.1.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.7 MB)
+build-and-test	Build Docker image	2026-12-13T17:09:56.8603232Z #9 2.413    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 541.5 MB/s eta 0:00:00
+build-and-test	Build Docker image	2026-12-13T17:09:56.8603777Z #9 2.423 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:57.1041821Z #9 2.425    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 228.7/228.7 kB 566.4 MB/s eta 0:00:00
+build-and-test	Build Docker image	2026-12-13T17:09:58.0914485Z #9 2.434 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:58.0915979Z #9 2.435    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 515.6 MB/s eta 0:00:00
+build-and-test	Build Docker image	2026-12-13T17:09:58.0916520Z #9 2.445 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+build-and-test	Build Docker image	2026-12-13T17:09:58.0917520Z #9 2.446    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.6/62.6 kB 575.4 MB/s eta 0:00:00
+build-and-test	Build Docker image	2026-12-13T17:09:58.0918405Z #9 2.517 Installing collected packages: typing-extensions, PyMySQL, pycparser, markupsafe, itsdangerous, gunicorn, click, blinker, werkzeug, sqlalchemy, jinja2, cffi, Flask, cryptography, Flask-SQLAlchemy
+build-and-test	Build Docker image	2026-12-13T17:09:58.0920048Z #9 3.655 Successfully installed Flask-3.1.1 Flask-SQLAlchemy-3.1.1 PyMySQL-1.1.1 blinker-1.9.0 cffi-2.1.1 click-8.5.1 cryptography-43.0.3 gunicorn-23.0.0 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 pycparser-3.12 sqlalchemy-2.1.10 typing-extensions-4.16.0 werkzeug-3.1.9
+build-and-test	Build Docker image	2026-12-13T17:09:58.1933140Z #9 3.655 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+build-and-test	Build Docker image	2026-12-13T17:09:58.1934955Z #9 3.757 
+build-and-test	Build Docker image	2026-12-13T17:09:58.1935740Z #9 3.757 [notice] A new release of pip is available: 24.0 -> 26.3.1
+build-and-test	Build Docker image	2026-12-13T17:09:58.1936252Z #9 3.757 [notice] To update, run: pip install --upgrade pip
+build-and-test	Build Docker image	2026-12-13T17:09:58.8054856Z #9 DONE 4.4s
+build-and-test	Build Docker image	2026-12-13T17:09:58.9813989Z 
+build-and-test	Build Docker image	2026-12-13T17:09:58.9814832Z #10 [5/5] COPY . .
+build-and-test	Build Docker image	2026-12-13T17:09:58.9815413Z #10 DONE 0.0s
+build-and-test	Build Docker image	2026-12-13T17:09:58.9815787Z 
+build-and-test	Build Docker image	2026-12-13T17:09:58.9815936Z #11 exporting to image
+build-and-test	Build Docker image	2026-12-13T17:09:58.9816242Z #11 exporting layers
+build-and-test	Build Docker image	2026-12-13T17:10:00.7195678Z #11 exporting layers 1.9s done
+build-and-test	Build Docker image	2026-12-13T17:10:00.9156484Z #11 exporting manifest sha256:68e84adce9ee42ba94caefb2252d824d2208c9200cce62ac565eedba61e99aff 0.0s done
+build-and-test	Build Docker image	2026-12-13T17:10:00.9157271Z #11 exporting config sha256:aea7080cbaefc81848665f8048172c4f9735d4897c159aa55d5338ab0f1a9ad2 done
+build-and-test	Build Docker image	2026-12-13T17:10:00.9158518Z #11 exporting attestation manifest sha256:2b006be00c34da1a5f53ba1c3a5edb01a968fc4de8a7795563c4d2749725519c done
+build-and-test	Build Docker image	2026-12-13T17:10:00.9159428Z #11 exporting manifest list sha256:98b824879ae48cbc244bb0355bab52b931582ab17bad9aca33bba7f1951074bb done
+build-and-test	Build Docker image	2026-12-13T17:10:00.9160286Z #11 naming to docker.io/library/student-management-system:ci done
+build-and-test	Build Docker image	2026-12-13T17:10:00.9161211Z #11 unpacking to docker.io/library/student-management-system:ci
+build-and-test	Build Docker image	2026-12-13T17:10:01.0922263Z #11 unpacking to docker.io/library/student-management-system:ci 0.3s done
+build-and-test	Build Docker image	2026-12-13T17:10:01.1469384Z #11 DONE 2.3s
+build-and-test	Post Set up Python	﻿2026-12-13T17:10:01.1616806Z Post job cleanup.
+build-and-test	Post Set up Python	2026-12-13T17:10:01.2614984Z (node:2459) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-and-test	Post Set up Python	2026-12-13T17:10:01.2616051Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-and-test	Post Checkout source code	﻿2026-12-13T17:10:01.2806886Z Post job cleanup.
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.3617065Z [command]/usr/bin/git version
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.3656907Z git version 2.56.1
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.3691979Z Temporarily overriding HOME='/home/runner/work/_temp/49271005-20ac-4b0f-9a78-f3f627152256' before making global git config changes
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.3692766Z Adding repository directory to the temporary git global config as a safe directory
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.3696932Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/student-management-system-devops/student-management-system-devops
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.3731436Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.3761191Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.4001096Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.4021091Z http.https://github.com/.extraheader
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.4031531Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.4070679Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.4298044Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-and-test	Post Checkout source code	2026-12-13T17:10:01.4333596Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-and-test	Complete job	﻿2026-12-13T17:10:01.4699110Z Cleaning up orphan processes
+build-and-test	Complete job	2026-12-13T17:10:01.5060206Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

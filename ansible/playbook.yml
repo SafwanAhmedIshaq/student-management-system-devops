@@ -15,8 +15,8 @@
       apt:
         name:
           - python3-pip
-          - docker.io
-          - docker-compose
+          - git
+          - curl
         state: present
         update_cache: true
 
@@ -32,8 +32,10 @@
         dest: "{{ app_env_file }}"
         mode: "0644"
 
-    - name: Ensure Docker service is running and enabled
-      service:
-        name: docker
-        state: started
-        enabled: true
+    - name: Install Python dependencies for the Student Management System app
+      pip:
+        name:
+          - flask
+          - flask-sqlalchemy
+          - pymysql
+        executable: pip3

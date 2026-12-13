@@ -14,3 +14,5 @@ venv/
 crash.log
 *.retry
 .DS_Store
+.claude/
+terraform/*.log
